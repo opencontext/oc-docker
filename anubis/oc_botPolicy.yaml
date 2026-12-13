@@ -10,6 +10,18 @@
 ## paths in your filesystem. If you don't have access to the Anubis source tree, check
 ## /usr/share/docs/anubis/data or in the tarball you extracted Anubis from.
 
+thresholds:
+  - name: moderate-suspicion
+    expression:
+      all:
+        - weight >= 10
+        - weight < 20
+    action: CHALLENGE
+    challenge:
+      algorithm: argon2id
+      difficulty: 6
+
+
 bots:
 
 # Path-based ALLOW rules - must come before generic browser CHALLENGE rules
