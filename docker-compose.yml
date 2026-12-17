@@ -21,6 +21,11 @@ services:
       timeout: 30s
       retries: 5
       start_period: 500ms
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "10"
     ports:
       - 8080:8080
     networks:
