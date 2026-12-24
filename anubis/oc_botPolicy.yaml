@@ -281,7 +281,7 @@ thresholds:
     challenge:
       # https://anubis.techaro.lol/docs/admin/configuration/challenges/metarefresh
       algorithm: metarefresh
-      difficulty: 1
+      difficulty: 2
 
   - name: moderate-suspicion
     expression:
@@ -291,4 +291,4 @@ thresholds:
     action: CHALLENGE
     challenge:
       algorithm: argon2id
-      difficulty: 6
+      difficulty: 8
