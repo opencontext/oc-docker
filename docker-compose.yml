@@ -10,7 +10,7 @@ services:
       BIND: ":8080"
       METRICS_BIND: ":9090"
       TARGET: "http://oc:8000"
-      DIFFICULTY: "4"
+      DIFFICULTY: "5"
       TIMEOUT: "45"
       POLICY_FNAME: "/data/cfg/oc_botPolicy.yaml"
       OG_PASSTHROUGH: "true"
